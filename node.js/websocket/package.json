@@ -2,7 +2,7 @@
   "dependencies": {
     "google-protobuf": "^3.21.4",
     "https-proxy-agent": "^7.0.6",
-    "protobufjs": "^7.4.0",
-    "ws": "^8.18.0"
+    "protobufjs": "^7.5.8",
+    "ws": "^8.20.1"
   }
 }
